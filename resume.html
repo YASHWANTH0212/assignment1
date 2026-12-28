@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Resume | Your Name</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="dashboard">
+    <aside class="sidebar">
+      <div>
+        <div class="brand">
+          <div class="avatar-badge">YN</div>
+          <div>
+            <div class="brand-name">Your Name</div>
+            <div class="brand-role">5th Semester Student</div>
+          </div>
+        </div>
+        <nav class="nav-links" aria-label="Primary Navigation">
+          <a href="index.html">Home</a>
+          <a href="biodata.html">Bio-data</a>
+          <a href="resume.html" class="on">Resume</a>
+          <a href="contact.html">Contact</a>
+        </nav>
+      </div>
+      <div class="sidebar-footer">Personal Portfolio Dashboard</div>
+    </aside>
+
+    <main class="main-area">
+      <header class="topbar">
+        <div>
+          <div class="page-tag">Academic &amp; Skills</div>
+          <h1>Resume</h1>
+        </div>
+        <span class="status-pill">Updated 2026</span>
+      </header>
+
+      <section class="card">
+        <h2>Education</h2>
+        <table class="data-table">
+          <tbody>
+            <tr>
+              <th>Degree, Your College</th>
+              <td>Pursuing, CGPA 0.0</td>
+            </tr>
+            <tr>
+              <th>PUC / 12th</th>
+              <td>Year, 00%</td>
+            </tr>
+            <tr>
+              <th>10th</th>
+              <td>Year, 00%</td>
+            </tr>
+          </tbody>
+        </table>
+      </section>
+
+      <section class="card">
+        <h2>Technical Skills</h2>
+        <button type="button" id="toggleSkills" class="btn">Show or hide skills</button>
+        <ul id="skillsList" class="skills-list">
+          <li>HTML and CSS</li>
+          <li>JavaScript and jQuery</li>
+          <li>PHP</li>
+        </ul>
+      </section>
+
+      <section class="card">
+        <h2>Projects</h2>
+        <div class="project-item">
+          <strong>Project title:</strong> one line on what it does and what you used.
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
