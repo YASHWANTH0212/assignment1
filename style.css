@@ -318,6 +318,16 @@ h2 {
   word-break: break-word;
 }
 
+.contact-box .value a {
+  color: var(--brown-main);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.contact-box .value a:hover {
+  color: var(--brown-dark);
+}
+
 @media (max-width: 820px) {
   .dashboard {
     flex-direction: column;
